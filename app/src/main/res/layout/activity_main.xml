@@ -1,0 +1,126 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="12dp"
+    android:background="@drawable/fondo">
+
+    <!-- Zona de combate -->
+    <FrameLayout
+        android:id="@+id/battle_area"
+        android:layout_width="match_parent"
+        android:layout_height="360dp">
+
+        <!-- Enemigo vivo -->
+        <ImageView
+            android:id="@+id/ivEnemy"
+            android:layout_width="200dp"
+            android:layout_height="200dp"
+            android:layout_gravity="center|end"
+            android:layout_marginEnd="24dp"
+            android:contentDescription="Enemigo"
+            android:scaleType="centerInside"
+            android:src="@drawable/enemy" />
+
+        <!-- Enemigo muerto -->
+        <ImageView
+            android:id="@+id/ivEnemyDead"
+            android:layout_width="190dp"
+            android:layout_height="187dp"
+            android:layout_gravity="center|end"
+            android:layout_marginEnd="24dp"
+            android:contentDescription="Enemigo Muerto"
+            android:scaleType="centerInside"
+            android:src="@drawable/enemy_dead"
+            android:translationX="50px"
+            android:translationY="120px"
+            android:visibility="gone" />
+
+        <!-- Hornet idle -->
+        <ImageView
+            android:id="@+id/ivHornetIdle"
+            android:layout_width="200dp"
+            android:layout_height="200dp"
+            android:layout_gravity="center|start"
+            android:layout_marginStart="24dp"
+            android:contentDescription="Hornet Idle"
+            android:scaleType="centerInside"
+            android:src="@drawable/knight"
+            android:visibility="visible" />
+
+        <!-- Hornet ataque normal -->
+        <ImageView
+            android:id="@+id/ivHornetAtk"
+            android:layout_width="200dp"
+            android:layout_height="200dp"
+            android:layout_gravity="center|start"
+            android:layout_marginStart="24dp"
+            android:contentDescription="Hornet Ataque"
+            android:scaleType="centerInside"
+            android:src="@drawable/knight_att"
+            android:visibility="gone" />
+
+        <!-- Hornet ataque fuerte -->
+        <ImageView
+            android:id="@+id/ivHornetStrong"
+            android:layout_width="429dp"
+            android:layout_height="289dp"
+            android:layout_gravity="center|start"
+            android:layout_marginStart="24dp"
+            android:contentDescription="Hornet Ataque Fuerte"
+            android:scaleType="centerInside"
+            android:src="@drawable/knight_strong"
+            android:visibility="gone" />
+
+    </FrameLayout>
+
+    <!-- Barra de vida del enemigo -->
+
+    <!-- Botones de ataque -->
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical">
+
+        <ProgressBar
+            android:id="@+id/pbEnemy"
+            style="?android:attr/progressBarStyleHorizontal"
+            android:layout_width="match_parent"
+            android:layout_height="30dp"
+            android:layout_marginBottom="12dp"
+            android:indeterminate="false"
+            android:max="100"
+            android:layout_margin="10dp"
+            android:progress="100" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="center"
+            android:orientation="horizontal">
+
+            <androidx.appcompat.widget.AppCompatButton
+                android:id="@+id/btnNormal"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:background="@drawable/btn_cambiar"
+                android:text="Espadaso"
+                android:layout_margin="10dp"/>
+
+            <androidx.appcompat.widget.AppCompatButton
+                android:id="@+id/btnStrong"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:layout_margin="10dp"
+                android:background="@drawable/btn_cambiar"
+                android:text="Espadaso Fuerte" />
+
+        </LinearLayout>
+    </LinearLayout>
+
+</LinearLayout>
